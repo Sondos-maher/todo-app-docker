@@ -1,0 +1,12 @@
+# ملفات النظام ومحرر الأكواد
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ملفات مش لازم تتحفظ في الريبو
+*.log
+node_modules/
+
+# ملفات Docker المحلية
+.dockerignore
